@@ -1,0 +1,129 @@
+/* Page Header */
+.page-header {
+  padding: var(--spacing-xl) 0 var(--spacing-lg);
+  background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+  text-align: center;
+  border-bottom: 2px solid var(--accent-color);
+}
+
+.certifications-section {
+  padding: 40px 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cert-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.cert-card {
+  background: #2d3e50;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+}
+
+.cert-card:hover {
+  transform: translateY(-5px);
+}
+
+.cert-badge img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  aspect-ratio: 16 / 9;
+  filter: brightness(60%);
+  transition: filter 0.3s ease;
+}
+
+.cert-content {
+  padding: 20px;
+}
+
+.cert-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #ffffff;
+}
+
+.cert-issuer,
+.cert-date {
+  font-size: 0.9rem;
+  color: #aeaeae;
+  margin-bottom: 4px;
+}
+
+.cert-description {
+  font-size: 0.95rem;
+  margin: 12px 0;
+  color: #e1e1e1;
+}
+
+.cert-skills {
+  margin-top: 10px;
+}
+
+.cert-skill-tag {
+  display: inline-block;
+  background-color: #95a3b2;
+  color: #333;
+  font-size: 0.8rem;
+  padding: 4px 8px;
+  border-radius: 5px;
+  margin: 3px 5px 0 0;
+}
+
+.cert-link {
+  margin-top: 15px;
+  display: inline-block;
+  color: #007acc;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.cert-link:hover {
+  text-decoration: underline;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.modal-content {
+  margin: 5% auto;
+  display: block;
+  max-width: 90%;
+  max-height: 80vh;
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+}
+
+.close {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  font-size: 36px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
